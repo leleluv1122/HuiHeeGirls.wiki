@@ -1,7 +1,7 @@
 ```java
 @Entity
 @org.hibernate.annotations.DynamicUpdate
-public class ~~~{
+public class Order{
 
 }
 ```
